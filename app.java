@@ -1,4 +1,4 @@
-# This program prints Hello, world!
+# This program prints welcome to my class!
 
 print('Hello, world!')
 
